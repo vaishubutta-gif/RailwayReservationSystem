@@ -40,7 +40,6 @@ public class Train {
         System.out.println("Total Seats: " + totalSeats);
         System.out.println("Available Seats: " + availableSeats);
         System.out.println("Booked Seats: "
-                + (totalSeats - availableSeats));
-    }
+               + (totalSeats - availableSeats));    }
 }
 
