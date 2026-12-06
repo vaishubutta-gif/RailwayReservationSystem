@@ -31,5 +31,12 @@ public class Train {
         System.out.println("Available Seats: " + availableSeats);
 
         System.out.println("--------------------------");
+// Display train seat information
+public void displaySeatStatus() {
+    System.out.println("Total Seats: " + totalSeats);
+    System.out.println("Available Seats: " + availableSeats);
+    System.out.println("Booked Seats: "
+            + (totalSeats - availableSeats));
+}
     }
 }
