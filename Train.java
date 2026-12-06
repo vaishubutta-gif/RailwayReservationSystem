@@ -1,4 +1,5 @@
 
+
 public class Train {
 
     int trainNo;
@@ -8,7 +9,7 @@ public class Train {
     int totalSeats;
     int availableSeats;
 
-   
+    // Constructor
     public Train(int trainNo, String trainName,
                  String source, String destination,
                  int totalSeats) {
@@ -21,7 +22,7 @@ public class Train {
         this.availableSeats = totalSeats;
     }
 
-   
+    // Display train details
     public void displayTrain() {
 
         System.out.println("Train Number: " + trainNo);
@@ -31,12 +32,15 @@ public class Train {
         System.out.println("Available Seats: " + availableSeats);
 
         System.out.println("--------------------------");
-// Display train seat information
-public void displaySeatStatus() {
-    System.out.println("Total Seats: " + totalSeats);
-    System.out.println("Available Seats: " + availableSeats);
-    System.out.println("Booked Seats: "
-            + (totalSeats - availableSeats));
-}
+    }
+
+    // Display seat information
+    public void displaySeatStatus() {
+
+        System.out.println("Total Seats: " + totalSeats);
+        System.out.println("Available Seats: " + availableSeats);
+        System.out.println("Booked Seats: "
+                + (totalSeats - availableSeats));
     }
 }
+

@@ -192,6 +192,30 @@ public class RailwayReservationSystem {
             }
         }
     }
+	
+// Search train by name
+static void searchTrain() {
+
+    System.out.print("Enter Train Name: ");
+    String searchName = sc.nextLine().trim();
+
+    boolean found = false;
+
+    for (Train t : trains) {
+
+        if (t.trainName.toLowerCase()
+                .contains(searchName.toLowerCase())) {
+
+            t.displayTrain();
+            found = true;
+        }
+    }
+
+    if (!found) {
+        System.out.println("No matching train found!");
+    }
+}
+
 
     // Main method
     public static void main(String[] args) {
@@ -209,6 +233,7 @@ public class RailwayReservationSystem {
             System.out.println("4. Cancel Reservation");
             System.out.println("5. Display Passenger Details");
             System.out.println("6. Exit");
+            System.out.println("7. Search Train");
 
             System.out.print("Enter Your Choice: ");
 
@@ -239,9 +264,13 @@ public class RailwayReservationSystem {
                 case 6:
                     System.out.println(
                             "Thank you for using Railway Reservation System!");
-
-                    sc.close();
+sc.close();
                     return;
+                case 7:
+    searchTrain();
+    break;
+
+                  
 
                 default:
                     System.out.println("Invalid Choice!");
