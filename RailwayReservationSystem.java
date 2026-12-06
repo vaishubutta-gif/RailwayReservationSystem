@@ -215,7 +215,16 @@ static void searchTrain() {
         System.out.println("No matching train found!");
     }
 }
+static void displaySeatStatus() {
 
+    System.out.println("\n===== TRAIN SEAT STATUS =====");
+
+    for (Train t : trains) {
+        System.out.println("Train: " + t.trainName);
+        t.displaySeatStatus();
+        System.out.println("----------------------");
+    }
+}
 
     // Main method
     public static void main(String[] args) {
@@ -234,6 +243,7 @@ static void searchTrain() {
             System.out.println("5. Display Passenger Details");
             System.out.println("6. Exit");
             System.out.println("7. Search Train");
+  	    System.out.println("8. Display Seat Status");
 
             System.out.print("Enter Your Choice: ");
 
@@ -269,7 +279,9 @@ sc.close();
                 case 7:
     searchTrain();
     break;
-
+		case 8:
+    displaySeatStatus();
+    break;
                   
 
                 default:
