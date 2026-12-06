@@ -1,0 +1,35 @@
+
+public class Train {
+
+    int trainNo;
+    String trainName;
+    String source;
+    String destination;
+    int totalSeats;
+    int availableSeats;
+
+   
+    public Train(int trainNo, String trainName,
+                 String source, String destination,
+                 int totalSeats) {
+
+        this.trainNo = trainNo;
+        this.trainName = trainName;
+        this.source = source;
+        this.destination = destination;
+        this.totalSeats = totalSeats;
+        this.availableSeats = totalSeats;
+    }
+
+   
+    public void displayTrain() {
+
+        System.out.println("Train Number: " + trainNo);
+        System.out.println("Train Name: " + trainName);
+        System.out.println("Source: " + source);
+        System.out.println("Destination: " + destination);
+        System.out.println("Available Seats: " + availableSeats);
+
+        System.out.println("--------------------------");
+    }
+}
