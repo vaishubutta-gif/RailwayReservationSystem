@@ -229,6 +229,28 @@ static void displayPassengerCount() {
     System.out.println("\n===== PASSENGER COUNT =====");
     System.out.println("Total Booked Passengers: " + tickets.size());
 }
+static void searchPassengerByName() {
+
+    Scanner sc = new Scanner(System.in);
+
+    System.out.print("Enter Passenger Name: ");
+    String searchName = sc.nextLine();
+
+    boolean found = false;
+
+    for (Ticket ticket : tickets) {
+
+        if (ticket.passenger.name.equalsIgnoreCase(searchName)) {
+
+            ticket.displayTicket();
+            found = true;
+        }
+    }
+
+    if (!found) {
+        System.out.println("Passenger not found!");
+    }
+}
 
     // Main method
     public static void main(String[] args) {
@@ -249,6 +271,7 @@ static void displayPassengerCount() {
             System.out.println("7. Search Train");
   	    System.out.println("8. Display Seat Status");
 	    System.out.println("9. Display Passenger Count");
+            System.out.println("10. Search Passenger by Name");
 
             System.out.print("Enter Your Choice: ");
 
@@ -290,7 +313,9 @@ sc.close();
 		case 9:
     displayPassengerCount();
     break;
-                  
+                 case 10:
+    searchPassengerByName();
+    break; 
 
                 default:
                     System.out.println("Invalid Choice!");
