@@ -225,6 +225,10 @@ static void displaySeatStatus() {
         System.out.println("----------------------");
     }
 }
+static void displayPassengerCount() {
+    System.out.println("\n===== PASSENGER COUNT =====");
+    System.out.println("Total Booked Passengers: " + tickets.size());
+}
 
     // Main method
     public static void main(String[] args) {
@@ -244,6 +248,7 @@ static void displaySeatStatus() {
             System.out.println("6. Exit");
             System.out.println("7. Search Train");
   	    System.out.println("8. Display Seat Status");
+	    System.out.println("9. Display Passenger Count");
 
             System.out.print("Enter Your Choice: ");
 
@@ -281,6 +286,9 @@ sc.close();
     break;
 		case 8:
     displaySeatStatus();
+    break;
+		case 9:
+    displayPassengerCount();
     break;
                   
 
