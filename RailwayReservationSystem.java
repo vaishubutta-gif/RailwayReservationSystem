@@ -252,6 +252,28 @@ static void searchPassengerByName() {
     }
 }
 
+static void displayBookingHistory() {
+
+    System.out.println("\n===== BOOKING HISTORY =====");
+
+    if (tickets.isEmpty()) {
+        System.out.println("No booking history available.");
+        return;
+    }
+
+    for (Ticket ticket : tickets) {
+
+        System.out.println("PNR Number: " + ticket.pnr);
+        System.out.println("Passenger Name: " + ticket.passenger.name);
+        System.out.println("Train Number: " + ticket.train.trainNo);
+        System.out.println("Train Name: " + ticket.train.trainName);
+        System.out.println("Source: " + ticket.train.source);
+        System.out.println("Destination: " + ticket.train.destination);
+
+        System.out.println("--------------------------");
+    }
+}
+
     // Main method
     public static void main(String[] args) {
 
@@ -272,6 +294,7 @@ static void searchPassengerByName() {
   	    System.out.println("8. Display Seat Status");
 	    System.out.println("9. Display Passenger Count");
             System.out.println("10. Search Passenger by Name");
+            System.out.println("11. Display Booking History");
 
             System.out.print("Enter Your Choice: ");
 
@@ -316,6 +339,9 @@ sc.close();
                  case 10:
     searchPassengerByName();
     break; 
+                 case 11:
+    displayBookingHistory();
+    break;
 
                 default:
                     System.out.println("Invalid Choice!");
